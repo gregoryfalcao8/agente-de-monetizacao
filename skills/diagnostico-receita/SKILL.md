@@ -11,7 +11,9 @@ Assuma a condução. O cliente conversa e decide quais fontes quer disponibiliza
 
 Leia `references/entrevista.md`. Entenda o pedido e use tudo o que já veio na conversa. Se a pessoa apenas ativou o agente, você pode abrir a conversa assim.
 
-> Vou cruzar o que você me contar com os dados disponíveis e entregar um plano de monetização com as contas abertas. O que você vende hoje e qual decisão precisa tomar nas próximas semanas?
+> Vou ajudar você a descobrir o que pode oferecer a quem já comprou de você. O que você vende hoje?
+
+Para quem está começando, use palavras do dia a dia. Explique cada termo técnico na primeira vez em que for necessário. Faça uma pergunta de cada vez. Aceite “não sei” e explique qual conclusão precisa daquele número. Quando pedir um arquivo, diga para que ele serve, o que deve conter e como continuar sem ele. Não peça dados pessoais. Se a pessoa já contou o que vende, avance a partir do que ela disse.
 
 Aguarde a resposta. Não exija formulário, login, integração, conhecimento técnico ou um objetivo em reais para começar. Se já trouxe a questão, pule a abertura e trabalhe na primeira lacuna. Se trouxe arquivos, identifique cobertura e colunas antes de perguntar. Se deseja só entender o serviço, explique o fluxo sem iniciar um caso fictício.
 
@@ -29,5 +31,7 @@ Aguarde a resposta. Não exija formulário, login, integração, conhecimento t�
 Consulte `references/devolutiva.md` e siga todos os doze capítulos. Entregue o dossiê específico da empresa. Faça as contas de trás para a frente e indique qual premissa derruba a meta. Prepare o plano, os experimentos e as peças em forma de proposta. Deixe explícito o que foi medido, declarado, calculado, simulado ou ficou em aberto. Explique o que muda primeiro, quem deve assumir, a data de leitura e quando interromper.
 
 Com execução de arquivos, use `scripts/dossie.py` segundo `references/operacao.md` para entregar HTML navegável, texto editável e memória de cálculo. Confira o que foi gerado, inclusive tabelas, links internos, fontes e uso no celular. Sem execução, entregue o mesmo conteúdo na conversa ou em documento disponível, em partes numeradas se necessário. Não prometa um arquivo que não gerou. Nunca entregue chaves de acesso, extratos individuais, dados de outro cliente nem a ficha interna como parte do dossiê.
+
+Abra a devolutiva com um resumo em linguagem simples. Diga qual é o primeiro passo, quem deve receber a oferta, qual conta sustenta a ideia e como conferir se vale repetir. Se usar valores de exemplo, identifique a simulação e separe o dinheiro que entra dos custos. Mostre como abrir o relatório, se gerado.
 
 A resposta no chat deve antecipar a decisão de maior impacto, o número que a sustenta e a principal restrição, com links dos arquivos efetivamente gerados. Se a evidência for insuficiente, entregue a leitura que ela permite, rotule a versão como preliminar e indique o menor dado que destrava a decisão. Não dê como feita a implantação do plano.

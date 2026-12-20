@@ -34,8 +34,20 @@ class Ativacao(unittest.TestCase):
         plugin = json.loads((ROOT / "plugin.json").read_bytes())
         self.assertEqual(plugin["extensions"]["com.openai"]["interface"]["displayName"], "Agente de Monetização")
 
+    def test_guia_de_primeiro_uso(self):
+        html = (ROOT / "COMECE-AQUI.html").read_text(encoding="utf-8")
+        self.assertIn("O que você vende hoje?", html)
+        self.assertIn("exemplos/dossie-simulado.html", html)
+        self.assertIn("/monetizacao", html)
+        for caminho in re.findall(r'href="([^"]+)"', html):
+            if not caminho.startswith(("https://", "#")):
+                self.assertTrue((ROOT / caminho).is_file(), caminho)
+        self.assertEqual((ROOT / "exemplos/dossie-simulado.html").read_text(
+            encoding="utf-8").count("<section id="), 12)
+
     def test_links_e_exemplo(self):
-        guia = (ROOT / "README.md").read_text(encoding="utf-8")
+        guia = "\n".join((ROOT / nome).read_text(encoding="utf-8")
+                         for nome in ("README.md", "GUIA-DETALHADO.md"))
         for link in re.findall(r"\]\(([^)]+)\)", guia):
             if not link.startswith(("https://", "#")):
                 self.assertTrue((ROOT / link).is_file(), link)

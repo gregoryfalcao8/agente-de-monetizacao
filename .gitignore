@@ -39,3 +39,5 @@ dossie*.md
 .mcp.json
 
 !exemplos/dossie-simulado.md
+!COMECE-AQUI.html
+!exemplos/dossie-simulado.html

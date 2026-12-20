@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Como usar o Agente de Monetização</title><style>body{margin:0;background:#f9faf6}</style></head><body>
+<style>
+.am-guia{--ink:#103336;--sub:#405e5d;--green:#006856;--line:#cddbd5;--mint:#a5f4ce;--fundo:#f9faf6;--font:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--fundo);font:400 17px/1.59 var(--font);text-align:left;overflow-wrap:anywhere;letter-spacing:normal}
+.am-guia *{box-sizing:border-box}
+.am-guia .am-limite{width:min(90%,940px);margin:0 auto}
+.am-guia .am-intro{color:#f9fbf7;background:#0d3436;border-bottom:5px solid var(--mint);position:relative;overflow:hidden}
+.am-guia .am-intro:after{content:"";position:absolute;pointer-events:none;width:min(62%,750px);right:-18%;height:88%;top:6%;background:repeating-radial-gradient(ellipse at 50% 50%,transparent 0 17px,#86e2bc40 18px 19px,transparent 20px 27px);mask-image:linear-gradient(94deg,transparent 14%,#000 80%);transform:rotate(-38deg) scaleY(.73);border-radius:100%}
+.am-guia .am-intro .am-limite{position:relative;z-index:1;padding:36px 0 44px}
+.am-guia .am-marca,.am-guia .am-tag,.am-guia .am-num{font:650 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
+.am-guia .am-marca{display:flex;align-items:center;gap:12px}
+.am-guia .am-marca svg{flex:none}
+.am-guia h2,.am-guia h3,.am-guia .am-exemplo h4{font:400 clamp(42px,5.5vw,72px)/1.03 Georgia,"Times New Roman",serif;letter-spacing:-.041em;margin:30px 0 19px;text-transform:none;color:inherit;max-width:17ch;text-wrap:balance}
+.am-guia h2 em{color:var(--mint);font-family:inherit}
+.am-guia p{margin:12px 0 18px;line-height:inherit;font-size:inherit;color:var(--sub)}
+.am-guia .am-intro p{font-size:clamp(17px,2.3vw,20px);color:#deede8;max-width:56ch}
+.am-guia .am-acoes{display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;margin:26px 0 14px}
+.am-guia a{color:var(--green);text-decoration:underline;text-underline-offset:4px;font:650 16px/1.4 var(--font)}
+.am-guia .am-link{color:#f5fbf9}
+.am-guia a.am-baixar{display:inline-flex;align-items:center;gap:20px;color:#0b3434;background:var(--mint);padding:13px 23px;border-radius:8px;text-decoration:none;font-weight:750}
+.am-guia a.am-baixar span{font-size:20px}
+.am-guia a:hover{text-decoration-thickness:2px}
+.am-guia a.am-baixar:hover{background:#ccffe5}
+.am-guia small{font:400 14px/1.4 var(--font);color:#c0ddd5;display:block}
+.am-guia .am-etapa{display:grid;grid-template-columns:60px minmax(0,1fr);gap:18px;padding:44px 0;border-bottom:1px solid var(--line)}
+.am-guia .am-etapa:last-child{border:0;padding-bottom:52px}
+.am-guia .am-num{font-size:15px;color:var(--green);letter-spacing:.05em;padding-top:9px}
+.am-guia h3{font-size:clamp(32px,4vw,45px);max-width:none;margin:0 0 16px;line-height:1.1}
+.am-guia h4{font:700 19px/1.35 var(--font);color:var(--ink);letter-spacing:-.02em;margin:0}
+.am-guia code{font:500 .88em/1.5 var(--mono);color:inherit;white-space:normal;padding:0;background:transparent}
+.am-guia .am-dupla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:25px 0 14px}
+.am-guia .am-app{display:flex;flex-direction:column;border-top:2px solid #5d9a8a;padding:18px 0 0}
+.am-guia .am-app p{font-size:16px;flex:1;margin:8px 0 14px}
+.am-guia .am-copiar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#e7f1eb;padding:13px 15px;border-radius:7px;min-height:84px}
+.am-guia .am-copiar code{font:500 16px/1.45 var(--font);user-select:all}
+.am-guia .am-app:first-child code{font-family:var(--mono)}
+.am-guia .am-copiar button{cursor:pointer;flex:none;font:650 14px/1.4 var(--font);min-height:42px;background:transparent;border:1px solid #73a69a;color:#07594e;border-radius:6px;padding:8px 11px;text-transform:none;letter-spacing:0}
+.am-guia .am-copiar button:hover{background:#cde6da}
+.am-guia blockquote{font:400 italic clamp(21px,2.5vw,25px)/1.37 Georgia,serif;letter-spacing:-.012em;padding:2px 0 2px 22px;margin:24px 0 30px;border-left:3px solid #31957f;color:var(--ink)}
+.am-guia summary{cursor:pointer;color:var(--green);font:650 16px/1.5 var(--font);padding:14px 0}
+.am-guia details[open] summary{padding-bottom:2px}
+.am-guia details p{font-size:16px}
+.am-guia details[open]{padding-bottom:10px}
+.am-guia .am-lista details{border-top:1px solid var(--line)}
+.am-guia .am-lista details:last-child{border-bottom:1px solid var(--line)}
+.am-guia .am-lista summary{color:var(--ink)}
+.am-guia .am-privado{font-size:15px;margin:20px 0 0}
+.am-guia .am-exemplo{background:#e6f2ea;padding:clamp(20px,4vw,34px);border-left:4px solid #14715c;margin:25px 0}
+.am-guia .am-tag{color:#05644f}
+.am-guia .am-exemplo h4{font-size:clamp(29px,4vw,44px);line-height:1.05;margin:15px 0 12px;max-width:none}
+.am-guia .am-etapa>div>p:last-child{margin-bottom:0}
+.am-guia :focus-visible{outline:3px solid #a06911;outline-offset:4px}
+@media(max-width:740px){
+.am-guia{font-size:16px}.am-guia .am-intro .am-limite{padding:26px 0 32px}.am-guia .am-intro:after{display:none}
+.am-guia h2{font-size:clamp(37px,10.5vw,53px);margin:26px 0 18px;max-width:18ch}
+.am-guia .am-marca,.am-guia .am-tag{font-size:11px;letter-spacing:.08em}
+.am-guia .am-num{padding-top:0;font-size:13px}
+.am-guia .am-etapa{grid-template-columns:minmax(0,1fr);gap:9px;padding:30px 0}
+.am-guia .am-dupla{grid-template-columns:minmax(0,1fr);gap:20px;margin:20px 0 10px}
+.am-guia .am-copiar{min-height:0;flex-wrap:wrap}.am-guia .am-copiar button{margin-left:auto}
+.am-guia .am-acoes{gap:18px}.am-guia .am-app{padding-top:14px}
+.am-guia .am-privado{font-size:14px}.am-guia blockquote{padding-left:16px}
+}
+@media print{.am-guia button,.am-guia .am-intro:after{display:none}.am-guia .am-etapa{display:block}.am-guia .am-app,.am-guia .am-exemplo{break-inside:avoid}.am-guia{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.am-guia .am-controle{margin:18px 0;font-size:16px}
+.am-guia .am-controle label{display:block;font-weight:650}
+.am-guia .am-controle b{float:right;color:#006856;font-variant-numeric:tabular-nums}
+.am-guia .am-controle input{display:block;clear:both;cursor:pointer;width:100%;height:32px;accent-color:#006856;margin:6px 0 2px}
+.am-guia .am-controle span{font-size:14px;color:#405e5d}
+.am-guia .am-contas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px;border-top:1px solid #aeccbd;padding-top:16px;font:500 15px/1.5 var(--font)}
+.am-guia .am-contas strong{display:block;font-size:clamp(21px,3vw,28px);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.am-guia .am-contas div:last-child{color:var(--green)}
+.am-guia .am-contas div.am-perda{color:#9b391c}
+.am-guia .am-exemplo .am-nota{font-size:16px;margin-bottom:0}
+.am-guia #am-inicio{scroll-margin-top:1rem}
+.am-guia .am-etapa:first-child .am-exemplo{margin-bottom:0}
+@media(max-width:590px){.am-guia .am-contas{display:block}.am-guia .am-contas div{display:flex;justify-content:space-between;align-items:center;gap:10px}.am-guia .am-contas strong{font-size:20px}.am-guia .am-contas div:last-child{border-top:1px solid #aeccbd;padding-top:8px;margin-top:8px}}
+</style>
+<section class="am-guia" lang="pt-BR" aria-label="Como usar o Agente de Monetização">
+  <div class="am-intro">
+    <div class="am-limite">
+      <div class="am-marca"><svg width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g transform="rotate(-36 24 24)" stroke-width="3" stroke-linecap="round"><ellipse cx="24" cy="24" rx="21" ry="14" stroke="#59aa9b"/><ellipse cx="24" cy="24" rx="12" ry="7" stroke="#a5f4ce"/><path d="M24 24H45" stroke="#0d3436" stroke-width="7"/><path d="M24 24H45" stroke="#a5f4ce" /><circle cx="24" cy="24" r="3" fill="#f8ebbd"/></g></svg>Agente de Monetização</div>
+      <h2>O que mais vender para quem <em>já comprou de você?</em></h2>
+      <p>O Agente de Monetização é um assistente de inteligência artificial. Ele conversa com você sobre o seu negócio e monta um plano para testar uma nova venda.</p>
+      <div class="am-acoes"><a href="#am-inicio" class="am-baixar">Como começar <span aria-hidden="true">↓</span></a><a class="am-link" href="exemplos/dossie-simulado.html" target="_blank" rel="noopener">Ver um relatório de exemplo ↗</a></div>
+      <small>Use no computador com o Claude Code ou o Codex. Você pode começar sem planilha.</small>
+    </div>
+  </div>
+  <div class="am-limite am-corpo">
+    <div class="am-etapa">
+      <div class="am-num">01</div>
+      <div>
+        <h3>O que ele faz na prática?</h3>
+        <p>Imagine que você vendeu um curso de fotografia para 100 pessoas. Depois do curso, 20 alunos pediram ajuda para editar as próprias fotos.</p>
+        <blockquote>O agente pergunta “Você já prometeu essa ajuda quando vendeu o curso?”</blockquote>
+        <p>Se você prometeu, o próximo passo é entregar o que combinou. Se for uma atividade extra, o agente pode sugerir uma oficina com cinco vagas. Aí ele ajuda você a fazer as contas.</p>
+        <div class="am-exemplo">
+          <div class="am-tag">Exemplo com números fictícios</div>
+          <h4>Quanto sobraria na oficina?</h4>
+          <p>Cada vaga custa R$ 200. Para realizar a oficina, você gasta R$ 300 no total, mesmo que sobrem vagas.</p>
+          <div class="am-controle" hidden>
+            <label>Vagas vendidas <b class="am-qtd">5 de 5</b><input type="range" min="0" max="5" step="1" value="5" aria-label="Número de vagas vendidas" aria-valuetext="5 de 5"></label>
+            <span>Arraste a bolinha para mudar o número de vendas.</span>
+          </div>
+          <div class="am-contas" aria-live="polite">
+            <div>Entram <strong class="am-entrada">R$ 1.000</strong></div>
+            <div>Custo total <strong>R$ 300</strong></div>
+            <div><span class="am-sinal">Sobram</span> <strong class="am-saldo">R$ 700</strong></div>
+          </div>
+          <p class="am-nota">Com duas vagas vendidas, você já cobre o custo. Os 20 pedidos de ajuda mostram interesse. Só o teste revela quantas pessoas pagariam.</p>
+        </div>
+      </div>
+    </div>
+    <div class="am-etapa" id="am-inicio">
+      <div class="am-num">02</div>
+      <div><h3>O que eu preciso para começar?</h3>
+        <p>Um computador e acesso ao <b>Claude Code</b> ou ao <b>Codex</b>. Basta um dos dois. Você pode começar sem conectar sua conta de vendas e sem saber programar.</p>
+        <p>Você já tem o agente. Agora abra a pasta <code>agente-de-monetizacao</code> no assistente que escolheu. Selecione a <b>pasta inteira</b> no seu assistente. A pasta certa contém os arquivos <code>CLAUDE.md</code> e <code>AGENTS.md</code>.</p>
+        <div class="am-dupla">
+          <div class="am-app"><h4>Se você usa o Claude Code</h4><p>Abra o aplicativo Claude, entre na aba <b>Code</b> e escolha o ambiente local. Selecione a pasta do agente. Cole o comando abaixo na conversa e aperte Enter.</p><div class="am-copiar"><code>/monetizacao</code><button hidden type="button" aria-label="Copiar comando do Claude Code">Copiar</button></div></div>
+          <div class="am-app"><h4>Se você usa o Codex</h4><p>Abra a pasta do agente como um projeto local. Comece uma conversa nesse projeto. Cole a mensagem abaixo e aperte Enter.</p><div class="am-copiar"><code>Inicie o Agente de Monetização. Faça uma pergunta por vez e use palavras simples.</code><button hidden type="button" aria-label="Copiar mensagem do Codex">Copiar</button></div></div>
+        </div>
+        <p><b>Como saber se deu certo?</b> O agente vai perguntar sobre o seu negócio. Ele pode começar com “O que você vende hoje?”.</p>
+        <details><summary>O agente não começou a entrevista?</summary><p>Abra uma nova conversa na pasta que contém os arquivos do agente. Cole esta mensagem no Claude Code ou no Codex.</p><div class="am-copiar"><code>Leia o arquivo skills/diagnostico-receita/SKILL.md e siga as instruções. Inicie o Agente de Monetização. Quero descobrir o que posso vender a quem já comprou de mim. Faça uma pergunta por vez.</code><button hidden type="button" aria-label="Copiar mensagem de ativação">Copiar</button></div></details>
+      </div>
+    </div>
+    <div class="am-etapa">
+      <div class="am-num">03</div>
+      <div><h3>Como funciona a conversa?</h3>
+        <p>Responda do seu jeito. Conte o que vende, para quem, por quanto e o que os clientes costumam pedir depois da compra.</p>
+        <blockquote>“Vendo um curso de fotografia por R$ 600. Vinte alunos pediram ajuda para editar as fotos. Será que vale fazer uma oficina?”</blockquote>
+        <p>O agente pergunta uma coisa por vez, compara as respostas com os números que você tiver e explica o que descobriu. Se não souber algum número, diga “não sei”.</p>
+        <h4>O que posso enviar?</h4>
+        <p>Se tiver uma planilha de vendas, envie uma cópia sem dados pessoais. Você também pode escrever na conversa quantas vendas fez, em qual período e quanto recebeu.</p>
+        <div class="am-lista">
+          <details><summary>Quais informações deixar na planilha?</summary><p>Use uma linha para cada venda. Inclua o código do pedido, a data, o produto, o valor, a moeda e se houve pagamento ou reembolso. Se quiser saber quem comprou de novo, use o mesmo código, como C001, em todas as compras da mesma pessoa.</p><p>No Excel ou no Google Planilhas, salve uma cópia em CSV, um formato de planilha simples. Anexe a cópia na conversa ou diga onde o arquivo está salvo no computador.</p></details>
+          <details><summary>O que mais pode ajudar?</summary><p>Conte quanto custa entregar seu produto, quanto gastou com anúncios e quantos clientes consegue atender. Você também pode resumir dúvidas, pedidos e motivos de desistência.</p></details>
+          <details><summary>Posso usar os dados da minha conta de vendas?</summary><p>Sim. Você pode baixar o relatório da sua plataforma ou autorizar uma conexão já configurada. Indique a conta e o período que o agente pode consultar. Cada plataforma pede sua própria autorização.</p><a href="https://github.com/gregoryfalcao8/agente-de-monetizacao/blob/main/GUIA-DETALHADO.md#conectar-uma-plataforma-é-opcional" target="_blank" rel="noopener">Como conectar uma conta ↗</a></details>
+        </div>
+        <p class="am-privado"><b>Proteja os dados dos clientes.</b> Retire nomes, e-mails, telefones, documentos e dados de pagamento. Guarde os arquivos em uma pasta privada fora do projeto. Nunca envie senhas ou códigos de acesso pelo chat.</p>
+      </div>
+    </div>
+    <div class="am-etapa">
+      <div class="am-num">04</div>
+      <div><h3>O que vou receber?</h3>
+        <p>Um relatório com um plano de ação. Ele mostra <b>quem procurar, o que oferecer, quanto custa testar e como saber se vale repetir.</b></p>
+        <p>No exemplo da oficina, o primeiro passo seria conferir o que o curso já inclui. Se a oficina for extra, você pode apresentar a ideia aos 20 interessados e ver se pelo menos duas pessoas pagariam os R$ 200.</p>
+        <p>O agente mostra a recomendação para você conferir. Corrija o que for preciso e peça a entrega.</p>
+        <div class="am-copiar"><code>Prepare meu relatório. Mostre o que devo fazer primeiro, as contas e o que ainda falta confirmar.</code><button hidden type="button" aria-label="Copiar pedido de relatório">Copiar</button></div>
+        <p>O relatório completo tem 12 partes. Se faltarem dados importantes, você recebe uma prévia. Quando o assistente gerar os arquivos, abra <code>dossie.html</code> no navegador. Se ele não puder salvar arquivos, leia a análise na conversa.</p>
+        <p>Você decide se quer colocar o plano em prática. O agente não envia ofertas aos seus clientes.</p>
+        <a href="exemplos/dossie-simulado.html" target="_blank" rel="noopener">Ver um relatório completo de uma empresa fictícia ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var guia=document.currentScript.previousElementSibling;
+  if(!guia || !guia.classList.contains('am-guia')) return;
+  var controle=guia.querySelector('.am-controle');
+  var slider=controle.querySelector('input');
+  function mostrarConta(){
+    var vagas=Number(slider.value), entrada=vagas*200, saldo=entrada-300;
+    var qtd=vagas+' de 5';
+    controle.querySelector('.am-qtd').textContent=qtd;
+    slider.setAttribute('aria-valuetext',qtd);
+    guia.querySelector('.am-entrada').textContent='R$ '+entrada.toLocaleString('pt-BR');
+    guia.querySelector('.am-sinal').textContent=saldo<0?'Faltam':'Sobram';
+    var saida=guia.querySelector('.am-saldo');
+    saida.textContent='R$ '+Math.abs(saldo).toLocaleString('pt-BR');
+    saida.parentElement.classList.toggle('am-perda',saldo<0);
+  }
+  slider.addEventListener('input',mostrarConta);
+  mostrarConta();
+  controle.hidden=false;
+  guia.querySelectorAll('.am-copiar button').forEach(function(btn){
+    btn.hidden=false;
+    btn.addEventListener('click',async function(){
+      var code=btn.previousElementSibling;
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        btn.textContent='Copiado!';
+      } catch(e) {
+        var range=document.createRange(), sel=window.getSelection();
+        range.selectNodeContents(code);
+        sel.removeAllRanges(); sel.addRange(range);
+        btn.textContent='Copie o texto';
+      }
+      setTimeout(function(){btn.textContent='Copiar'},2400);
+    });
+  });
+})();
+</script>
+
+</body></html>
