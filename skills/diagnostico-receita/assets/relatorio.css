@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+:root{--ink:#102e34;--sub:#4a6264;--teal:#046b61;--mint:#a2f2cc;--line:#d1ded9;--paper:#fbfbf7;--muted:#edf4ef}
+html{scroll-padding-top:1.6rem}
+body{background:var(--paper);color:var(--ink);font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0;overflow-wrap:anywhere}
+.shell{width:min(1260px,89vw);margin:auto}
+header{background:#0c3036;color:#fcfff9;border-bottom:5px solid #61c99e;position:relative;overflow:hidden}
+header:after{content:'';pointer-events:none;position:absolute;bottom:23%;right:-3%;width:min(41vw,600px);aspect-ratio:1;background:repeating-radial-gradient(ellipse at center,transparent 0 14px,#64bca236 15px 16px,transparent 17px 28px);transform:rotate(-28deg) scaleY(.62);mask-image:linear-gradient(90deg,transparent,#000)}
+header .shell{position:relative;z-index:1;padding:36px 0 41px}
+.kicker,.cards,.layout{display:flex;gap:1.2em}
+.kicker{justify-content:space-between;border-bottom:1px solid #447075;padding-bottom:22px;align-items:center;flex-wrap:wrap}
+small,.tag,.kicker strong,.meta{font:600 12px/1.45 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.09em}
+.kicker strong{color:#f6fff9;letter-spacing:.18em}
+.kicker small{color:var(--mint)}
+.client{color:var(--mint);font-weight:600;margin:44px 0 10px;font-size:21px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.08;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(42px,5.3vw,76px);max-width:19ch;text-wrap:balance}
+.intro{font-size:clamp(17px,1.45vw,22px);max-width:66ch;color:#e2f3f0;margin:22px 0}
+.intro b{font-size:12px;white-space:normal;color:var(--mint)}
+.meta{color:#bad6d4;letter-spacing:.06em;margin-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px;gap:20px}
+.cards:empty{display:none}
+.cards div{border-top:1px solid #53787b;color:#c1d9d6;font-size:14px;padding:16px 0 0}
+.cards strong{display:block;color:white;font-size:clamp(20px,2vw,32px);font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:3px}
+.layout{align-items:flex-start;gap:6%;padding:54px 0 64px}
+nav{position:sticky;top:30px;flex:0 0 22%;max-height:92vh;overflow:auto}
+nav small,section small{display:block;color:var(--teal);margin:0 0 15px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;display:flex;gap:12px;line-height:1.4;border-top:1px solid var(--line);padding:11px 4px}
+nav span{font:13px/1.55 ui-monospace,Menlo,monospace;color:var(--teal)}
+nav a:hover,nav a:focus{background:#e3f3ec}
+main{flex:1;min-width:0}
+h2{font-size:clamp(34px,3.6vw,53px);margin-bottom:26px;max-width:27ch;text-wrap:balance}
+section{padding-bottom:44px;margin-bottom:44px;border-bottom:1px solid #95afab}
+article{padding:26px 0;border-top:1px solid var(--line)}
+.tag{color:var(--teal);font-size:11px}
+h3{margin:9px 0 10px;font-size:clamp(21px,1.8vw,27px);line-height:1.24;font-weight:600;letter-spacing:-.02em}
+p{margin:10px 0 0}
+article p{max-width:76ch;color:#294448}
+.decisao,.hipotese,.lacuna{padding:24px 25px 27px;background:#e9f4ee;border:0;border-left:4px solid #25856a;margin:10px 0 24px}
+.hipotese{background:#f8f1e2;border-color:#c89033}
+.hipotese .tag{color:#89520b}
+.lacuna{background:#f9eee9;border-color:#b35d38}
+.lacuna .tag{color:#964324}
+.scroll{overflow-x:auto;margin-top:20px;scrollbar-width:thin}
+table{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:#fff}
+td,th{text-align:left;padding:12px 13px;min-width:94px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:normal;word-break:normal}
+th{font-weight:600;color:white;background:#17474a;font-size:13px}
+td:first-child{font-weight:600}
+tbody tr:nth-child(even){background:var(--muted)}
+tbody tr:hover{background:#ddf1e7}
+.top{font-size:13px;color:var(--teal);text-underline-offset:4px}
+footer{font-size:14px;color:var(--sub)}
+@media(max-width:850px){
+.shell{width:90%}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.cards strong{font-size:clamp(17px,4.5vw,26px)}
+.layout{display:block;padding-top:30px}.kicker{gap:10px}.client{margin-top:30px}
+nav{position:static;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;max-height:none;margin:0 0 40px;overflow:visible}
+nav small{grid-column:1/-1}nav a{font-size:13px;gap:7px;padding:10px 1px}
+body{font-size:16px}.tag{letter-spacing:.045em}
+article{padding:21px 0}.decisao,.hipotese,.lacuna{padding:18px 15px}
+td,th{padding:9px 10px}.scroll{padding-bottom:5px}header:after{display:none}
+}
+@media print{
+@page{size:A4 landscape;margin:16mm}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#fff;font-size:11pt}.shell{width:100%}header .shell{padding:10mm}header{break-inside:avoid}
+.layout{display:block;padding:0}nav,.top{display:none}main{max-width:100%}
+section{break-before:page;margin:0;padding:0;border:0}
+h1{font-size:36pt}h2{font-size:26pt}h3{font-size:15pt}
+article{padding:12px;orphans:3;widows:3}.lead,h2,h3,small{break-after:avoid}
+.scroll{overflow:visible}table{font-size:9pt;table-layout:auto}thead{display:table-header-group}
+th,td{min-width:0;white-space:normal;font-size:8.5pt;padding:6px;overflow-wrap:anywhere}tr{break-inside:avoid}
+footer{padding-top:10mm}
+}

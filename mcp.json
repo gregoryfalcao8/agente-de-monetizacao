@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sro-cakto": {
+      "type": "streamable-http",
+      "url": "https://mcp.cakto.com.br",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": [
+              "read",
+              "orders",
+              "products",
+              "subscriptions",
+              "offers",
+              "analytics",
+              "payments"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

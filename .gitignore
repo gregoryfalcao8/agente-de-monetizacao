@@ -1,0 +1,35 @@
+# Ambiente local e credenciais
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pem
+*.key
+*credentials*.json
+*credenciais*.json
+*token*.json
+*secret*.json
+
+# Casos, extratos e relatórios locais
+casos/
+caso/
+dados/
+privado/
+entrega/
+outputs/
+*.csv
+!exemplos/vendas.csv
+!exemplos/midia.csv
+*.xlsx
+*.xls
+*.json
+!plugin.json
+!mcp.json
+*.html
+*.pdf
+*.zip
+dossie*.md

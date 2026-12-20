@@ -1,0 +1,7 @@
+pedido_id;data;status;bruto;moeda;cliente_id;produto;taxas;reembolso;chargeback;liquido;tipo;canal
+p01;2026-01-03;pago;1.200,00;BRL;a;Formação;120,00;;;1080,00;inicial;Direto
+p02;2026-01-07;pago;200,00;BRL;b;Curso;20;;;180;inicial;Direto
+p03;2026-01-29;reembolsado;200;BRL;c;Curso;0;200;;0;inicial;Meta
+p04;2026-02-03;pago;100,00;BRL;a;Mentoria;10;;;90;recompra;Direto
+p05;2026-02-05;parcial;200;BRL;b;Curso;20;50;;130;renovacao;Direto
+p06;2026-02-26;chargeback;200;BRL;d;Curso;0;;200;0;inicial;Meta

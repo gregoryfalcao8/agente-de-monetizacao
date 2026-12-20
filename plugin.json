@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agente-de-monetizacao",
+  "version": "1.0.1",
+  "description": "Agente de diagnóstico de monetização. Conduz a entrevista, cruza vendas, pesquisas e mídia e entrega um dossiê com oportunidades e plano de ação.",
+  "keywords": [
+    "receita oculta",
+    "monetização",
+    "diagnóstico",
+    "recompra",
+    "segmentação",
+    "devolutiva"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Agente de Monetização",
+        "shortDescription": "Diagnóstico de monetização",
+        "longDescription": "Converse sobre sua operação, autorize a leitura das fontes disponíveis ou envie extratos. O agente investiga o histórico de compra e as restrições da operação, testa cenários e entrega um dossiê com evidências, prioridades, peças e critérios para medir o resultado.",
+        "category": "Business & Operations",
+        "logo": "./assets/sro.svg",
+        "composerIcon": "./assets/sro.svg",
+        "defaultPrompt": [
+          "Iniciar meu diagnóstico de monetização. Conduza a entrevista, uma pergunta por vez.",
+          "Quero cruzar os pedidos da minha plataforma com os dados de mídia e entender a recompra.",
+          "Quero retomar meu diagnóstico de monetização e revisar o dossiê."
+        ]
+      }
+    }
+  },
+  "repository": "https://github.com/gregoryfalcao8/agente-de-monetizacao"
+}
