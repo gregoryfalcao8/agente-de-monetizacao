@@ -33,3 +33,9 @@ outputs/
 *.pdf
 *.zip
 dossie*.md
+.claude/settings.local.json
+.claude/worktrees/
+.codex/
+.mcp.json
+
+!exemplos/dossie-simulado.md
